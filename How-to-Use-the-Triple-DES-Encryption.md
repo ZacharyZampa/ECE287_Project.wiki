@@ -1,4 +1,4 @@
-A video of the system in use can be found here2. The important steps are:
+A video of the system in use can be found from the Video Demonstration page. The important steps are:
 * Turn reset switch on (SW17)
 * Specify encryption or decryption (SW15)
     * High is decryption, low is encryption
