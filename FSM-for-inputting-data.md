@@ -1,0 +1,1 @@
+![High-level FSM for the Bit_Input module](https://raw.githubusercontent.com/ZacharyZampa/ECE287_Project/master/Bit_Input_fsm.png)
